@@ -14,14 +14,13 @@ x install llm_client
 
 ## Code insight
 
-Total: **1,471,524** lines of code across **199** files in the top 5 languages.
+Total: **9,232** lines of code across **63** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 1,456,276 | 0 | 0 | 81 |
-| Rust | 15,096 | 930 | 2,614 | 107 |
-| Toml | 152 | 1 | 14 | 6 |
-| Markdown | 0 | 226 | 63 | 5 |
+| Rust | 9,158 | 544 | 1,560 | 56 |
+| Toml | 74 | 0 | 8 | 3 |
+| Markdown | 0 | 203 | 53 | 4 |
 
 ## Source
 
@@ -30,22 +29,22 @@ Total: **1,471,524** lines of code across **199** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 254 · **Forks**: 26 · **Open issues**: 6 · **Contributors**: 2
+- **Stars**: 254 · **Forks**: 27 · **Open issues**: 6 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 1 · **Commits**: 71
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 1 · **Commits**: 205
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-04 | 0 | 0 | 0 | 2 | 1 | 16 |
+| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 124 |
+| last60d | 2026-10-27 | 0 | 0 | 0 | 0 | 0 | 124 |
+| 90d | 2026-09-27 | 0 | 0 | 0 | 0 | 0 | 124 |
+| last180d | 2026-06-29 | 0 | 0 | 0 | 0 | 0 | 124 |
+| 360d | 2025-12-31 | 0 | 0 | 0 | 0 | 0 | 124 |
+| last720d | 2025-01-05 | 0 | 0 | 0 | 2 | 1 | 150 |
 
 ## Improve this data
 
@@ -56,4 +55,4 @@ Install metadata for llm_client lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:39:55Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:23:13Z._
