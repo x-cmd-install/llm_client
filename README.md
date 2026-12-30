@@ -14,15 +14,15 @@ x install llm_client
 
 ## Code insight
 
-Total: **15,930** lines of code across **88** files in the top 5 languages.
+Total: **18,396** lines of code across **92** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 14,702 | 534 | 1,732 | 76 |
-| Css | 1,098 | 14 | 232 | 1 |
-| Toml | 114 | 3 | 16 | 5 |
+| Rust | 17,158 | 561 | 1,959 | 80 |
+| Css | 1,106 | 15 | 234 | 1 |
+| Toml | 116 | 4 | 16 | 5 |
 | Html | 16 | 1 | 0 | 1 |
-| Markdown | 0 | 398 | 96 | 5 |
+| Markdown | 0 | 609 | 158 | 5 |
 
 ## Source
 
@@ -35,18 +35,18 @@ Total: **15,930** lines of code across **88** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 1 · **Commits**: 258
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 0 · **Closed issues**: 5 · **Open issues**: 1 · **Commits**: 274
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 172 |
-| last60d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 172 |
-| 90d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 172 |
-| last180d | 2026-07-02 | 0 | 0 | 0 | 0 | 0 | 172 |
-| 360d | 2026-01-03 | 0 | 0 | 0 | 0 | 0 | 172 |
-| last720d | 2025-01-08 | 0 | 0 | 0 | 2 | 1 | 203 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 187 |
+| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 187 |
+| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 187 |
+| last180d | 2026-07-03 | 0 | 0 | 0 | 0 | 0 | 187 |
+| 360d | 2026-01-04 | 0 | 0 | 0 | 0 | 0 | 187 |
+| last720d | 2025-01-09 | 0 | 0 | 0 | 2 | 1 | 219 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for llm_client lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:31:09Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:57:45Z._
